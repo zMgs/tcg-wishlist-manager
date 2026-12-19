@@ -1,0 +1,2 @@
+TCG Wishlist Manager — consulte README.md.
+Demonstração: publique em projeto independente.
